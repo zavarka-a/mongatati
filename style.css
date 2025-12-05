@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --paper: #f8f3e6;
+  --sepia: #e0d3c5;
+  --ink: #3c3630;
+  --rust: #a85d3f;
+  --mocha: #8c7863;
+  --border: #d4c5b0;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Serif JP', serif;
+  line-height: 1.7;
+  background-image: 
+    linear-gradient(rgba(248, 243, 230, 0.9), rgba(248, 243, 230, 0.9)),
+    url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23e0d3c5' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background: var(--sepia);
+  border-bottom: 2px dashed var(--border);
+  padding: 1.2rem 0;
+  text-align: center;
+}
+
+.logo {
+  font-family: 'Cinzel', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--rust);
+  letter-spacing: 3px;
+  text-shadow: 1px 1px 0 var(--sepia);
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--mocha);
+  margin-top: 0.4rem;
+  font-style: italic;
+}
+
+.hero {
+  padding: 4rem 0 6rem;
+  background: 
+    linear-gradient(rgba(248, 243, 230, 0.85), rgba(248, 243, 230, 0.85)),
+    url('/ara.jpg') center/cover no-repeat;
+}
+
+.hero-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 2.2rem;
+  color: var(--ink);
+  margin-bottom: 1.2rem;
+  line-height: 1.3;
+}
+
+.lead {
+  font-size: 1.1rem;
+  margin-bottom: 1.8rem;
+  color: var(--mocha);
+}
+
+.author,
+.studio {
+  font-weight: 600;
+  color: var(--rust);
+}
+
+.vintage-btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  background: var(--rust);
+  color: var(--paper);
+  text-decoration: none;
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+}
+
+.vintage-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.vintage-btn:hover::after {
+  opacity: 1;
+}
+
+.vhs-badge {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.3rem 0.8rem;
+  background: #2a211c;
+  color: #ffcc00;
+  font-size: 0.75rem;
+  font-family: monospace;
+  letter-spacing: 1px;
+  border: 1px solid #555;
+}
+
+.hero-image {
+  flex: 0 0 300px;
+}
+
+.book-cover {
+  background: transparent;
+  border: none;
+  padding: 0;
+  box-shadow: 4px 6px 12px rgba(0, 0, 0, 0.15);
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.book-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid var(--border);
+  filter: sepia(20%) contrast(1.05) brightness(0.95);
+}
+
+.site-footer {
+  background: var(--sepia);
+  border-top: 2px dashed var(--border);
+  padding: 2.5rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+.footer-text {
+  color: var(--mocha);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.copyright {
+  color: var(--ink);
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.footer-deco {
+  margin-top: 1.2rem;
+  color: var(--rust);
+  font-size: 1.2rem;
+  letter-spacing: 6px;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    order: -1;
+    margin-bottom: 2rem;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+  }
+}
